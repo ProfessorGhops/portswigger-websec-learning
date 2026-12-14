@@ -2,6 +2,7 @@
 
 **Topic:** 
 **Difficulty:** Apprentice / Practitioner / Expert
+
 **Date:** 12/15/2026
 
 ## Goal
